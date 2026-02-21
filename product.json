@@ -1,0 +1,249 @@
+{
+  "name": "ClientPulse",
+  "slug": "clientpulse",
+  "tagline": "Never get ghosted by a client again.",
+  "description": "ClientPulse is a project status and contract protection platform for freelancers and contractors. It tracks client responsiveness, creates timestamped proof of deliverables, sends automated check-in nudges when clients go silent, and arms freelancers with smart contract clauses — so you never lose weeks of income waiting in the dark.",
+  "category": "BETTER_ALTERNATIVE",
+  "pain_point": "Freelancers lose thousands of dollars when clients silently pause or ghost projects without notice, leaving them unable to plan, bill, or move on.",
+  "target_audience": "Independent freelancers, 1099 contractors, small agencies, and consultants who manage multiple client projects and have been burned by unresponsive or disappearing clients.",
+  "competitors": [
+    "Bonsai",
+    "HoneyBook",
+    "Dubsado",
+    "Fiverr Workspace"
+  ],
+  "competitive_gaps": [
+    "No existing tool monitors client responsiveness or detects silence patterns",
+    "Contract templates lack pause clauses, kill fees, and scope freeze terms",
+    "No timestamped proof-of-delivery system for dispute protection",
+    "Existing tools optimize for pre-project (proposals, booking) not mid-project protection",
+    "No multi-party chain tracking for subcontractors working through vendors"
+  ],
+  "features": [
+    {
+      "name": "Project Status Dashboard",
+      "description": "Central command view showing all active projects with real-time status indicators (active, waiting on client, paused, at risk, completed). Color-coded health bars show days since last client response.",
+      "layer": 0,
+      "priority": "critical",
+      "acceptance_criteria": [
+        "Dashboard loads within 2 seconds showing all projects",
+        "Each project shows status badge, last activity date, and client health indicator",
+        "Projects sortable by status, last response, and deadline",
+        "Mobile-responsive layout for checking status on the go"
+      ]
+    },
+    {
+      "name": "Client Communication Timeline",
+      "description": "Chronological, timestamped log of all interactions with each client — messages sent, deliverables submitted, responses received, and silence gaps. Creates an undeniable paper trail.",
+      "layer": 1,
+      "priority": "critical",
+      "acceptance_criteria": [
+        "Timeline entries are timestamped and immutable once created",
+        "Supports manual log entries with notes and file attachments",
+        "Silence gaps are visually highlighted with duration labels",
+        "Timeline is exportable as PDF for dispute documentation"
+      ]
+    },
+    {
+      "name": "Deliverable Tracking & Proof",
+      "description": "Upload and timestamp deliverables with read-receipt-style confirmation. When you submit work, ClientPulse creates a cryptographic timestamp proving when it was delivered — protecting you in payment disputes.",
+      "layer": 1,
+      "priority": "critical",
+      "acceptance_criteria": [
+        "Deliverables can be uploaded with SHA-256 hash verification",
+        "Each submission generates a timestamped delivery receipt",
+        "Client-facing link allows clients to acknowledge receipt",
+        "Proof-of-delivery exportable as a signed PDF document"
+      ]
+    },
+    {
+      "name": "Ghost Alert System",
+      "description": "Configurable alerts that fire when a client hasn't responded within your defined threshold. Escalating notifications: gentle reminder at 3 days, warning at 7 days, critical at 14 days. Thresholds are fully customizable per client.",
+      "layer": 2,
+      "priority": "critical",
+      "acceptance_criteria": [
+        "Users can set per-client silence thresholds (default: 3, 7, 14 days)",
+        "Alerts sent via email and in-app notifications",
+        "Alert history is logged in the communication timeline",
+        "Snooze and dismiss options for each alert level"
+      ]
+    },
+    {
+      "name": "Automated Check-In Nudges",
+      "description": "Professional, templated follow-up emails sent automatically to clients when silence thresholds are hit. Customizable templates with merge fields for project name, last deliverable, and days waiting.",
+      "layer": 2,
+      "priority": "critical",
+      "acceptance_criteria": [
+        "Pre-built templates for 3-day, 7-day, and 14-day follow-ups",
+        "Merge fields auto-populate with project and client data",
+        "Users can customize templates or write their own",
+        "Sent nudges are logged in the communication timeline with delivery status"
+      ]
+    },
+    {
+      "name": "Smart Contract Clause Library",
+      "description": "Pre-written, lawyer-reviewed contract clauses for project pauses, kill fees, scope freezes, payment-on-silence, and communication SLAs. Copy-paste into your existing contracts or generate a full addendum.",
+      "layer": 2,
+      "priority": "high",
+      "acceptance_criteria": [
+        "Library includes at least 12 clause templates across 5 categories",
+        "Each clause has plain-English explanation of what it protects",
+        "Clauses customizable with fill-in-the-blank fields (rates, days, etc.)",
+        "Export as formatted document compatible with e-signature tools"
+      ]
+    },
+    {
+      "name": "Client Health Score",
+      "description": "Algorithmic scoring (0-100) of each client relationship based on response times, payment history, scope change frequency, and communication patterns. Helps freelancers identify red-flag clients before problems escalate.",
+      "layer": 3,
+      "priority": "high",
+      "acceptance_criteria": [
+        "Score updates automatically based on logged interactions",
+        "Breakdown shows which factors are dragging the score down",
+        "Historical trend chart shows score over time",
+        "Score thresholds trigger proactive warnings"
+      ]
+    },
+    {
+      "name": "Invoice & Milestone Tracker",
+      "description": "Link invoices to project milestones and track payment status alongside project status. See at a glance: work delivered, invoice sent, payment received — or payment overdue while client is silent.",
+      "layer": 3,
+      "priority": "high",
+      "acceptance_criteria": [
+        "Milestones linkable to deliverables and invoices",
+        "Payment status tracked: draft, sent, viewed, paid, overdue",
+        "Overdue payments trigger alerts alongside silence alerts",
+        "Summary view shows total outstanding across all clients"
+      ]
+    },
+    {
+      "name": "Multi-Party Chain View",
+      "description": "For contractors working through agencies or vendors, map the full chain (you → vendor → end client) and track where communication is breaking down. Know if the bottleneck is your vendor or the end client.",
+      "layer": 3,
+      "priority": "medium",
+      "acceptance_criteria": [
+        "Support for up to 4 parties in a project chain",
+        "Each party has its own response tracking and health score",
+        "Visual chain diagram shows communication flow and bottlenecks",
+        "Notes field for documenting each party's role and contact info"
+      ]
+    },
+    {
+      "name": "Email Integration",
+      "description": "Connect your email to automatically log client communications. ClientPulse detects replies and updates project status and silence timers automatically — no manual logging needed.",
+      "layer": 4,
+      "priority": "medium",
+      "acceptance_criteria": [
+        "Gmail and Outlook OAuth integration",
+        "Automatic detection of client replies resets silence timer",
+        "Email content is logged in the communication timeline",
+        "Privacy controls allow excluding specific threads"
+      ]
+    },
+    {
+      "name": "Scope Change Tracker",
+      "description": "Log and timestamp scope changes with original vs. modified requirements. When clients claim something was 'always in scope,' you have documented proof of the change and when it was requested.",
+      "layer": 4,
+      "priority": "medium",
+      "acceptance_criteria": [
+        "Scope items can be added, modified, and versioned",
+        "Each change is timestamped with who requested it",
+        "Side-by-side diff view of original vs. current scope",
+        "Scope change report exportable for billing justification"
+      ]
+    },
+    {
+      "name": "Analytics & Insights",
+      "description": "Aggregate analytics across all clients: average response times, ghost rates, revenue at risk from silent clients, busiest months, and client reliability rankings. Data-driven freelancing.",
+      "layer": 5,
+      "priority": "low",
+      "acceptance_criteria": [
+        "Dashboard shows aggregate stats across all projects",
+        "Revenue-at-risk calculation based on silent/paused projects",
+        "Client reliability leaderboard",
+        "Monthly/quarterly trend reports"
+      ]
+    },
+    {
+      "name": "Team & Agency Mode",
+      "description": "Invite team members to collaborate on client management. Assign projects to team members, share client timelines, and get agency-wide visibility into client health across all accounts.",
+      "layer": 6,
+      "priority": "low",
+      "acceptance_criteria": [
+        "Role-based access: admin, manager, member",
+        "Projects assignable to individual team members",
+        "Agency dashboard shows all clients across all team members",
+        "Per-seat billing for team plans"
+      ]
+    }
+  ],
+  "keywords": [
+    "freelancer tools",
+    "client management",
+    "freelance contract",
+    "client ghosting",
+    "project tracking freelance",
+    "freelancer protection",
+    "contract management",
+    "1099 contractor tools",
+    "freelance project management",
+    "client communication tracker"
+  ],
+  "subreddits": [
+    "freelance",
+    "freelanceWriters",
+    "webdev",
+    "graphic_design",
+    "DesignJobs",
+    "startups",
+    "smallbusiness",
+    "Upwork",
+    "digitalnomad",
+    "consulting"
+  ],
+  "color_primary": "#6D28D9",
+  "color_secondary": "#4C1D95",
+  "hero": {
+    "headline": "Stop Losing Money to Silent Clients",
+    "subheadline": "ClientPulse monitors your client relationships, alerts you when projects stall, and gives you the proof and contract tools to protect your income. Built by freelancers who got burned.",
+    "cta_text": "Start Free",
+    "cta_url": "/signup"
+  },
+  "problem": {
+    "headline": "Freelancers Lose $5,000+ Per Year to Ghosting Clients",
+    "points": [
+      "You deliver work on time, then hear nothing for weeks — unable to plan, bill, or take on new clients while you wait in limbo.",
+      "When disputes arise, you have no timestamped proof of when deliverables were submitted or when the client stopped responding.",
+      "Your contracts have no clauses for project pauses, kill fees, or communication SLAs — leaving you with zero leverage when clients vanish.",
+      "Working through a vendor or agency adds another layer of silence — you can't tell if the bottleneck is your contact or their client."
+    ]
+  },
+  "solution": {
+    "headline": "Your Early Warning System for Client Relationships",
+    "description": "ClientPulse gives freelancers what they've never had: real-time visibility into client responsiveness. Track every project's pulse with automated silence detection, timestamped deliverable proof, and smart contract clauses that protect your income before problems start. When a client goes dark, you'll know in days — not weeks — and have the documentation and leverage to act."
+  },
+  "faq": [
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes. Track up to 3 active clients with full silence detection, communication timeline, and deliverable proof for free. Paid plans unlock unlimited clients, email integration, and advanced analytics."
+    },
+    {
+      "question": "Do I need to change my existing workflow?",
+      "answer": "No. ClientPulse works alongside your current tools. Log deliverables manually in 30 seconds, or connect your email for automatic tracking. No migration or complex setup required."
+    },
+    {
+      "question": "Are the contract clauses legally binding?",
+      "answer": "Our clause templates are reviewed by freelance-specialized attorneys and designed for US/UK jurisdictions. However, we recommend having your own lawyer review any contract before signing. The clauses are a strong starting point, not a substitute for legal advice."
+    },
+    {
+      "question": "What happens to my data if I cancel?",
+      "answer": "You can export all timelines, deliverable proofs, and reports as PDFs before canceling. Your data is retained for 90 days after cancellation in case you want to reactivate."
+    },
+    {
+      "question": "Can clients see my dashboard or health scores?",
+      "answer": "Never. Clients only see what you explicitly share: deliverable links and check-in emails. Your dashboard, health scores, and internal notes are completely private."
+    }
+  ],
+  "total_score": 147,
+  "monetization_mode": "free"
+}
